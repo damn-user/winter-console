@@ -3,6 +3,12 @@
 
 A collection of lightweight, dependency-free Python scripts featuring real-time **3D rotating ASCII animations** to create a festive atmosphere right in your terminal.
 
+## 📸 Preview
+
+<img width="640" height="652" alt="preview" src="https://github.com/user-attachments/assets/bf94abe8-ce48-43c3-903b-eaffd1095803" />
+
+
+
 ## ✨ Features
 * **Pure 3D Math:** Real-time 3D projection, rotation matrices, and lighting/depth rendering implemented from scratch.
 * **Zero dependencies:** Built using only Python's standard library (no `numpy`, `pygame`, or `curses` required).
@@ -34,10 +40,6 @@ Make sure you have **Python 3.x** installed. No `pip install` needed!
    *(On macOS/Linux, you might need to use `python3` instead of `python`)*
 
 3. Press `Ctrl + C` to exit.
-
-## 📸 Preview
-
-https://github.com/user-attachments/assets/60e4a285-defa-43d6-818f-fd2197790343
 
 
 
